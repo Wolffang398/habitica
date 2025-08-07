@@ -20,7 +20,7 @@ import {
 } from '../../../libs/tasks/utils';
 import { apiError } from '../../../libs/apiError';
 
-const requiredGroupFields = '_id leader tasksOrder name';
+const requiredGroupFields = '_id leader tasksOrder name type';
 // @TODO: abstract to task lib
 const types = Tasks.tasksTypes.map(type => `${type}s`);
 // _allCompletedTodos is currently in BETA and is likely to be removed in future
