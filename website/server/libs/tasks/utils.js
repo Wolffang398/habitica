@@ -5,7 +5,7 @@ import {
 } from '../errors';
 import shared from '../../../common';
 
-export const requiredGroupFields = '_id leader tasksOrder name';
+export const requiredGroupFields = '_id leader tasksOrder name type';
 
 export async function validateTaskAlias (tasks, res) {
   const tasksWithAliases = tasks.filter(task => task.alias);

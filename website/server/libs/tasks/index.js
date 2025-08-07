@@ -313,7 +313,8 @@ function canNotEditTasks (group, user, assignedUserId) {
   const isNotGroupLeader = group.leader !== user._id;
   const isManager = Boolean(group.managers[user._id]);
   const userIsAssigningToSelf = Boolean(assignedUserId && user._id === assignedUserId);
-  return isNotGroupLeader && !isManager && !userIsAssigningToSelf;
+  const isParty = group.type === 'party';
+  return isNotGroupLeader && !isManager && !userIsAssigningToSelf && !isParty;
 }
 
 function groupSubscriptionNotFound (group) {
